@@ -1,0 +1,15 @@
+# OS / エディタ
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# 公開しない資料はここに置く（Gitには上がらない）
+private/
+*.private.*
+
+# 元データ（大きいファイル・実物書類）
+*.pptx
+*.xlsx
+*.docx
+*.pdf
