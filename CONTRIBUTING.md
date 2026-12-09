@@ -1,5 +1,32 @@
 # 書き方・更新のルール
 
+## 共同編集の始め方（最初の1回だけ）
+Claude Code を使って編集します。
+
+1. **GitHub CLI を入れてログインする**
+   ```
+   winget install --id GitHub.cli -e
+   gh auth login --web
+   ```
+2. **このリポジトリを手元にコピーする**（好きな場所で実行）
+   ```
+   gh repo clone yenya-kenzai/reuse-manual
+   ```
+3. **履歴に残る名前とメールを設定する**（`reuse-manual` フォルダの中で実行）
+   ```
+   git config user.name "自分の名前"
+   git config user.email "<GitHubの数字ID>+<ユーザー名>@users.noreply.github.com"
+   ```
+   メールは GitHub の [Settings › Emails](https://github.com/settings/emails) に表示される非公開アドレスを使ってください（公開リポジトリなので個人のアドレスは使わない）。
+4. **Claude Code で `reuse-manual` フォルダを開き、「リユースマニュアル」と話しかける**
+   最新の内容の取り込み → 進み具合の確認 → ヒアリング → 執筆 → 反映 まで案内してくれます。
+
+## 共同編集のルール
+- 編集は `main` に直接反映してかまいません。
+- **作業を始める前に必ず最新を取り込む**（Claude Code が自動で行います）。
+- **同じページを2人が同時に書かない。** 書き始める前に、どのページを書くか一声かける。
+- 他の人が書いた内容を大きく変えるときは、消さずに補足するか、書いた人に確認する。
+
 ## ⚠️ 公開前に必ず確認すること
 このリポジトリは一般公開されます。以下は**載せない**でください。
 
