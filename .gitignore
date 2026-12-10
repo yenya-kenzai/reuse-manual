@@ -14,3 +14,11 @@ private/
 *.xlsx
 *.docx
 *.pdf
+
+# 音声・動画の元データ（公開しない）
+音声/
+*.m4a
+*.mp3
+*.wav
+*.mp4
+*.mov
